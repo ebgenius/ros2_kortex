@@ -91,7 +91,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/base_link.STL" />
+          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/base_link.glb" />
         </geometry>
         <material name="">
           <color rgba="0.803 0.824 0.820 1" />
@@ -116,7 +116,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/shoulder_link.STL" />
+          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/shoulder_link.glb" />
         </geometry>
         <material name="">
           <color rgba="0.803 0.824 0.820 1" />
@@ -148,7 +148,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/arm_link.STL" />
+          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/arm_link.glb" />
         </geometry>
         <material name="">
           <color rgba="0.803 0.824 0.820 1" />
@@ -180,7 +180,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/forearm_link.STL" />
+          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/forearm_link.glb" />
         </geometry>
         <material name="">
           <color rgba="0.803 0.824 0.820 1" />
@@ -212,7 +212,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/lower_wrist_link.STL" />
+          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/lower_wrist_link.glb" />
         </geometry>
         <material name="">
           <color rgba="0.803 0.824 0.820 1" />
@@ -244,7 +244,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/upper_wrist_link.STL" />
+          <mesh filename="package://kortex_description/arms/gen3_lite/${dof}dof/meshes/upper_wrist_link.glb" />
         </geometry>
         <material name="">
           <color rgba="0.803 0.824 0.820 1" />
