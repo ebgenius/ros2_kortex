@@ -1,0 +1,957 @@
+{
+  "meshes": {
+    "kortex_description/arms/gen3/6dof/meshes/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04643970727920532,
+          0.046156734228134155,
+          0.1708499938249588
+        ],
+        "aabb_min": [
+          -0.046052321791648865,
+          -0.04600000008940697,
+          3.091991940262773e-11
+        ],
+        "area": 0.08237742055134711,
+        "centroid": [
+          -0.00428806990297767,
+          -0.001101696574549035,
+          0.0893660884427923
+        ],
+        "digest": "76f7b7520bc3183a356972ed27211f4b9f3321a851bff9b18403e581e735277c",
+        "triangles": 4194
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.9490821011618986,
+        14.9991547787178,
+        31.883854662556846
+      ],
+      "normals": "smoothed",
+      "sha256": "df0696945daf4c412c7e5eb4dcfa9e43cdeee4b49c93dbe7e1a9f58022b87b7b",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/6dof/meshes/base_link.STL",
+      "source_sha256": "943d08080967df2d7a292159af30dc0e8266f164c065a41c3f172e3b91ddf380"
+    },
+    "kortex_description/arms/gen3/6dof/meshes/bicep_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04600009694695473,
+          0.04599998891353607,
+          0.014425000175833702
+        ],
+        "aabb_min": [
+          -0.04600009694695473,
+          -0.456020325422287,
+          -0.052835240960121155
+        ],
+        "area": 0.2565441464945708,
+        "centroid": [
+          -8.851715895246974e-07,
+          -0.21997840269222746,
+          -0.024621066529166225
+        ],
+        "digest": "82530b7610ee317e258ef322d33dfa37fe27769633761cc42be787ce251b4524",
+        "triangles": 15666
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.525448296030227,
+        14.962589652076275,
+        24.292880067131023
+      ],
+      "normals": "smoothed",
+      "sha256": "d24e586bd7e0716a51d8a11927148b25e4c5f91ab45284d4a1fd181e81dc51e5",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/6dof/meshes/bicep_link.STL",
+      "source_sha256": "1b0f84b00c10b9eafa6b65fe93db264a5fa90b89b393e4a277ad13f952c47175"
+    },
+    "kortex_description/arms/gen3/6dof/meshes/bracelet_no_vision_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03823139891028404,
+          0.03750000149011612,
+          1.5199186353953564e-09
+        ],
+        "aabb_min": [
+          -0.03832210972905159,
+          -0.03750000149011612,
+          -0.06442499905824661
+        ],
+        "area": 0.0518308988545452,
+        "centroid": [
+          0.00022649449871275183,
+          -0.0007585069496719955,
+          -0.03420211662009425
+        ],
+        "digest": "8772dea6ff1ec67d1ab4a27ecb546a036d9eb39c409f07d7f8208b4489217b7b",
+        "triangles": 26686
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.602480500003148,
+        14.997765275243182,
+        18.182590810295654
+      ],
+      "normals": "smoothed",
+      "sha256": "0ed2e375779c9412f4fd436070457eb9baf993556bbd11c3c4799df13c1f9b50",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/6dof/meshes/bracelet_no_vision_link.STL",
+      "source_sha256": "5b2ec7dafbf6a3c9a2cac717d18132a8a1efd9fcb8f2c40d9c12c8ece7323ec8"
+    },
+    "kortex_description/arms/gen3/6dof/meshes/bracelet_with_vision_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.045499999076128006,
+          0.07467016577720642,
+          1.5199184133507515e-09
+        ],
+        "aabb_min": [
+          -0.045499999076128006,
+          -0.03750000149011612,
+          -0.06442499905824661
+        ],
+        "area": 0.086596963691165,
+        "centroid": [
+          0.0001962776376075298,
+          0.02069770778756236,
+          -0.04093575676035159
+        ],
+        "digest": "c5cc948ed8f5cfcf3dfc6769a0dc4e3ad59501a871d07adf6e250e7c96731082",
+        "triangles": 52020
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.16482157412438,
+        14.866091391551656,
+        19.76471810221303
+      ],
+      "normals": "smoothed",
+      "sha256": "f87c5abf0f5c3f2a0d9e6873379daa1f8ed0508faae9a25b5da0a9b2aeb137c0",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/6dof/meshes/bracelet_with_vision_link.STL",
+      "source_sha256": "4cdfef4c7df3d239378b522f3b92e98aaca326d6da602fe876a179a28aeb569b"
+    },
+    "kortex_description/arms/gen3/6dof/meshes/forearm_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04600009694695473,
+          0.22089999914169312,
+          0.028645064681768417
+        ],
+        "aabb_min": [
+          -0.04600009694695473,
+          -0.04600000008940697,
+          -0.05594068393111229
+        ],
+        "area": 0.153697435607818,
+        "centroid": [
+          4.5027279337442005e-07,
+          0.0902203634530228,
+          -0.01964058612875909
+        ],
+        "digest": "0f8a2461e96324fb3498e805be410b2b89c72a8bfa96a3e93d04099dd00cb4da",
+        "triangles": 9124
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.104955415151682,
+        8.076622749092687,
+        15.37642760876724
+      ],
+      "normals": "smoothed",
+      "sha256": "23d327793526550d4e86af2712248487c404388dd95b5e2a78545d1c31140e10",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/6dof/meshes/forearm_link.STL",
+      "source_sha256": "a835c44a59d534eaf46d61f005f19af3c3855f1136aba8bb2ae58aae24158074"
+    },
+    "kortex_description/arms/gen3/6dof/meshes/shoulder_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04635825753211975,
+          0.04605689272284508,
+          -8.40425506964948e-10
+        ],
+        "aabb_min": [
+          -0.04635825753211975,
+          -0.048651374876499176,
+          -0.1743750125169754
+        ],
+        "area": 0.13165620970431322,
+        "centroid": [
+          5.547167087997346e-08,
+          -0.009859939327523947,
+          -0.08413306090397307
+        ],
+        "digest": "5afe536fbd25b16e602d37345df3c2c6524d53e0d4fec71a0351547dbd34e314",
+        "triangles": 9538
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.55524535807116,
+        10.284324366155516,
+        15.79967944223807
+      ],
+      "normals": "smoothed",
+      "sha256": "46f2c8081be154e0f4ff9be5826a7cae96680ffa5b3199d101f88a3de03faf8c",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/6dof/meshes/shoulder_link.STL",
+      "source_sha256": "6ddffa8f20dd1542a9d9d25560579a377e9d91abc8eedc3496c0be53107136c0"
+    },
+    "kortex_description/arms/gen3/6dof/meshes/spherical_wrist_1_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03499838337302208,
+          0.05304647982120514,
+          0.0
+        ],
+        "aabb_min": [
+          -0.03500000014901161,
+          -0.03500000014901161,
+          -0.14100368320941925
+        ],
+        "area": 0.0987220160062636,
+        "centroid": [
+          -8.519507634437252e-07,
+          0.011918179158711342,
+          -0.06916028234474579
+        ],
+        "digest": "5fe044d2f8f547e88dcf1bde5825d5394efda2d44a88708ed5bb4773f2314fc8",
+        "triangles": 10928
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.3980575533466206,
+        6.665267427749049,
+        12.37221155861494
+      ],
+      "normals": "smoothed",
+      "sha256": "38be20a193c307e422f43bcccf0394379ed1b8884dc0ad03d0bac5e4dd2a4ada",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/6dof/meshes/spherical_wrist_1_link.STL",
+      "source_sha256": "7238c38da8302f033bb923a6c5928e030bd12ebf8648dbfa7dbc2e849da0f35a"
+    },
+    "kortex_description/arms/gen3/6dof/meshes/spherical_wrist_2_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03500000014901161,
+          0.11840000003576279,
+          0.03482494875788689
+        ],
+        "aabb_min": [
+          -0.03500000014901161,
+          -0.03507822006940842,
+          -0.053327109664678574
+        ],
+        "area": 0.09874817212002343,
+        "centroid": [
+          -2.788654996155497e-07,
+          0.04855584378462101,
+          -0.01212192844771078
+        ],
+        "digest": "bc475b6ec6591bdae3c4ef740d48fcbca570047bdba059f5dcee0590d0e06c89",
+        "triangles": 10338
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.584781292035749,
+        7.115069093017272,
+        13.58753436901745
+      ],
+      "normals": "smoothed",
+      "sha256": "131b2e53d3a57eafeb6068a99356cff521b89a61f92cde2e394bbcb266f02bd8",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/6dof/meshes/spherical_wrist_2_link.STL",
+      "source_sha256": "4a497fc7e8db1115057910d4e86bc1e4593c1a617ad66355fea5c5b8392b8b8c"
+    },
+    "kortex_description/arms/gen3/7dof/meshes/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0464395210146904,
+          0.04615670070052147,
+          0.1708499938249588
+        ],
+        "aabb_min": [
+          -0.04605209082365036,
+          -0.04600000008940697,
+          0.0
+        ],
+        "area": 0.07986689530851071,
+        "centroid": [
+          -0.003938922792798581,
+          -0.0012297619644759097,
+          0.08748275208395495
+        ],
+        "digest": "f6683c21c492dfe46882030bbc650512b375659f85f75d4f433c380366eb9705",
+        "triangles": 3572
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.944722475901472,
+        14.9954686943816,
+        31.88280809363387
+      ],
+      "normals": "smoothed",
+      "sha256": "5b8c1c8d0f12944a4102dce93c6ffad8cd155587195463d5cd37fab4cfe8faa0",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/7dof/meshes/base_link.dae",
+      "source_sha256": "a57b7e81bde9ae27e2dc329b69940d57dceef2c91d3ed146cebd24157587f96e"
+    },
+    "kortex_description/arms/gen3/7dof/meshes/bracelet_no_vision_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.038225531578063965,
+          0.037499960511922836,
+          0.0
+        ],
+        "aabb_min": [
+          -0.038319818675518036,
+          -0.037499960511922836,
+          -0.06442499160766602
+        ],
+        "area": 0.05181928635262453,
+        "centroid": [
+          0.00021835287693462618,
+          -0.0007538584386183704,
+          -0.03419937322624296
+        ],
+        "digest": "8c0d614cfd4a10f6f1e6a33760e83b17c15cdc7fd4e5cb1c170f8cb2cd3dbd87",
+        "triangles": 20837
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        8.400628795942076,
+        15.284387422036053,
+        24.03822298694767
+      ],
+      "normals": "smoothed",
+      "sha256": "6efd4dd41f3b900edbc044ea65bb974b084460525d21e702d59c5183435390b5",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/7dof/meshes/bracelet_no_vision_link.dae",
+      "source_sha256": "71f04feaabaa41628e4c9d99526fdec2382fc1fde66490d047529a43ffd69072"
+    },
+    "kortex_description/arms/gen3/7dof/meshes/bracelet_with_vision_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.045499980449676514,
+          0.037499960511922836,
+          -0.002499996917322278
+        ],
+        "aabb_min": [
+          -0.045499980449676514,
+          -0.07467091083526611,
+          -0.06442499160766602
+        ],
+        "area": 0.06632389391813222,
+        "centroid": [
+          -1.6246703741691515e-05,
+          -0.022401958854986914,
+          -0.03852876389211547
+        ],
+        "digest": "244b25760ca0084dcc589b5f83c060746c2ce37b8a12392d8fc6c969e3bc266c",
+        "triangles": 23280
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.984130466684782,
+        13.290521518441984,
+        21.746758190837543
+      ],
+      "normals": "smoothed",
+      "sha256": "4eef939717c9a9670d928f3c0fd5ea162e26ea04f2bdf9b7bbb12c094e682b94",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/7dof/meshes/bracelet_with_vision_link.dae",
+      "source_sha256": "9d1ce2448edde5f92720bee3a9a9d082f06f7d9081aed36e695710045b940a0a"
+    },
+    "kortex_description/arms/gen3/7dof/meshes/forearm_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04600005969405174,
+          0.04600000008940697,
+          0.028623750433325768
+        ],
+        "aabb_min": [
+          -0.04600005969405174,
+          -0.22089989483356476,
+          -0.05594068020582199
+        ],
+        "area": 0.15370800798326695,
+        "centroid": [
+          -1.6209241025759328e-06,
+          -0.09000939435047418,
+          -0.019905214230912727
+        ],
+        "digest": "33a73123b2dcf36a77286155c6c34a330a4fbe76c4e5ce24edc228e65e0617ab",
+        "triangles": 8431
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.167878819411596,
+        8.01480116274556,
+        14.995556339289175
+      ],
+      "normals": "smoothed",
+      "sha256": "9f3e33d0708147d7a0c84f33443560a027e24ccb978af1a3f8e3a65cb076892f",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/7dof/meshes/forearm_link.dae",
+      "source_sha256": "ec855302f5d738e74e8155338c1c5450bedee2eafa5328343af9f76899ebc9af"
+    },
+    "kortex_description/arms/gen3/7dof/meshes/half_arm_1_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04600005969405174,
+          0.04600000008940697,
+          0.03962390869855881
+        ],
+        "aabb_min": [
+          -0.04600005969405174,
+          -0.2248000055551529,
+          -0.055377598851919174
+        ],
+        "area": 0.1842959934900837,
+        "centroid": [
+          3.2464972740599443e-06,
+          -0.10485312174962398,
+          -0.018059771780720497
+        ],
+        "digest": "546346e573876bee2c8ee4314f92d464520ca7bd7304c2e59fad7e9d21be7f16",
+        "triangles": 9368
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.8772581555004484,
+        9.035991608075577,
+        15.109603871612702
+      ],
+      "normals": "smoothed",
+      "sha256": "39ff165c658792c9e78da62a15f972a59b342329184e3d9985702a5fdb99db3c",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/7dof/meshes/half_arm_1_link.dae",
+      "source_sha256": "b2c5f24ca944a4e96154937310cfb056d22410d7b63ecee84ba9f4706f56d381"
+    },
+    "kortex_description/arms/gen3/7dof/meshes/half_arm_2_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04600005969405174,
+          0.04599845036864281,
+          -0.0023749470710754395
+        ],
+        "aabb_min": [
+          -0.04600005969405174,
+          -0.04900258034467697,
+          -0.2563750147819519
+        ],
+        "area": 0.1800589741511364,
+        "centroid": [
+          1.619907817227113e-06,
+          -0.011290743564886867,
+          -0.12565726967135743
+        ],
+        "digest": "606bc9e838a844bda2969f4c18a08f97a2180f7bb51a5f07d283e931f224ad4f",
+        "triangles": 7952
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.423989112448464,
+        10.751379264641207,
+        22.37068318219994
+      ],
+      "normals": "smoothed",
+      "sha256": "7be5b1916a2f1f7ef407cb8e66d79a9e66929e766cc8b194a5b62d75b613f7d3",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/7dof/meshes/half_arm_2_link.dae",
+      "source_sha256": "5ba8c983b03325589856dc51da8485ca85aa7c74e9b6b903ac5de919e839c5fe"
+    },
+    "kortex_description/arms/gen3/7dof/meshes/shoulder_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.046325501054525375,
+          0.04600048065185547,
+          -0.0023749470710754395
+        ],
+        "aabb_min": [
+          -0.046325501054525375,
+          -0.04854201897978783,
+          -0.17437489330768585
+        ],
+        "area": 0.13167886642734372,
+        "centroid": [
+          6.080790777869801e-07,
+          -0.010172946776214331,
+          -0.08442782272259697
+        ],
+        "digest": "f0d37330eb6a2cdface3399bd5fa77299d6ec524dc1d572b1e0e27ad40fd2dee",
+        "triangles": 6939
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.753904963253626,
+        12.384778218148355,
+        16.98479855291351
+      ],
+      "normals": "smoothed",
+      "sha256": "26d8e147729bdf98d2112e3a1e73052c9d4ce3e2511bbadd9550aa33a6d1b4ca",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/7dof/meshes/shoulder_link.dae",
+      "source_sha256": "06d1cc69d57335e90157a060015df8f55e6f25f8657c63bb478ac0331a0cff73"
+    },
+    "kortex_description/arms/gen3/7dof/meshes/spherical_wrist_1_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03499995917081833,
+          0.03499995917081833,
+          -0.002499996917322278
+        ],
+        "aabb_min": [
+          -0.03499834984540939,
+          -0.05304646119475365,
+          -0.14100369811058044
+        ],
+        "area": 0.0987223087744549,
+        "centroid": [
+          9.271713004270353e-07,
+          -0.012228257532651032,
+          -0.069469534462929
+        ],
+        "digest": "1627ccdbe52cfa40f2d48ab0fff7fc79759e25f511db5e057306e5dd17eb0f39",
+        "triangles": 9616
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.741652398379919,
+        6.9148606490483004,
+        12.86088886321837
+      ],
+      "normals": "smoothed",
+      "sha256": "b9ca520c2d0ec2cdbe2776d9ffa29444c22d81297fa5d35cf0abf0fc39c46c65",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/7dof/meshes/spherical_wrist_1_link.dae",
+      "source_sha256": "472a192998cee3d747b7cee86440aa5bc52287bef9a89daf9397f18b3f5da82d"
+    },
+    "kortex_description/arms/gen3/7dof/meshes/spherical_wrist_2_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03499995917081833,
+          0.03507816046476364,
+          0.03482490032911301
+        ],
+        "aabb_min": [
+          -0.03499995917081833,
+          -0.11840000003576279,
+          -0.053327079862356186
+        ],
+        "area": 0.09876584809944888,
+        "centroid": [
+          -2.637258796485854e-06,
+          -0.04825198971531689,
+          -0.012433106855602106
+        ],
+        "digest": "57f521900687bd478582c0a08e995381fd197869327dd1f4b9729d1098a8cf30",
+        "triangles": 8814
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.9490398719595987,
+        7.4177904113736535,
+        13.451502833553329
+      ],
+      "normals": "smoothed",
+      "sha256": "c9abaef90b9a2b7eed9f3f806a9d2e7f04b0b87749d1efd0b8277ebd5ed51ef2",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3/7dof/meshes/spherical_wrist_2_link.dae",
+      "source_sha256": "d3c84c0b23604470da48825caa9ac61d6d08250a280e7c0a0422c1caf103f818"
+    },
+    "kortex_description/arms/gen3_lite/6dof/meshes/arm_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03950394690036774,
+          0.31949886679649353,
+          0.0567193403840065
+        ],
+        "aabb_min": [
+          -0.03950394690036774,
+          -0.03949884697794914,
+          0.00025001473841257393
+        ],
+        "area": 0.07732855205765847,
+        "centroid": [
+          -2.3601075591858044e-06,
+          0.14039139708819184,
+          0.029255918632675893
+        ],
+        "digest": "fd48e86b8641f672b48397ef0be04b6414382188594492edb4a7510f034719fb",
+        "triangles": 13920
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.527767073568002,
+        13.616591406612791,
+        22.73755031959364
+      ],
+      "normals": "smoothed",
+      "sha256": "6b0f9d7efaf6eed8db0c7580cb0b76749930851e5788d43986dc8fd231b9d593",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3_lite/6dof/meshes/arm_link.STL",
+      "source_sha256": "2daa1e649cd64d19865c13ab977a7b09a560218a25a969f741b41bd1d869c582"
+    },
+    "kortex_description/arms/gen3_lite/6dof/meshes/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03988959267735481,
+          0.039500001817941666,
+          0.12800000607967377
+        ],
+        "aabb_min": [
+          -0.039500001817941666,
+          -0.039500001817941666,
+          0.0
+        ],
+        "area": 0.0959903689426017,
+        "centroid": [
+          -0.0029336838064804426,
+          -9.317962617136972e-05,
+          0.05440318274978595
+        ],
+        "digest": "b81d554c367c1767db0c3e9a6b02dd131936e62cd13a4a5b84c5f6d544ea71a7",
+        "triangles": 37348
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.7990932740011236,
+        13.83095295040569,
+        20.24289226460586
+      ],
+      "normals": "smoothed",
+      "sha256": "f7550bebc8819a7f951dde9b9ea791a0015ae7a58d2655904734606b0120d94a",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3_lite/6dof/meshes/base_link.STL",
+      "source_sha256": "84025360b601d1afdec0b65f1fcfc1e1ff12c91db9e8952f38d89f20bd54fb6d"
+    },
+    "kortex_description/arms/gen3_lite/6dof/meshes/forearm_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.040259137749671936,
+          0.03949877247214317,
+          0.05500413477420807
+        ],
+        "aabb_min": [
+          -0.040259137749671936,
+          -0.13975000381469727,
+          -0.01274904329329729
+        ],
+        "area": 0.04413931881130923,
+        "centroid": [
+          -3.5294655585202265e-07,
+          -0.05451683811745046,
+          0.023736863855522164
+        ],
+        "digest": "d9cd6b863447af49166432482f42aa2e898fa1cb7263d63b84f54758b48c35ef",
+        "triangles": 16596
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.72703663804802,
+        12.101414920856088,
+        20.681910381461904
+      ],
+      "normals": "smoothed",
+      "sha256": "c02643203c8b6a158c9ac4f34f54c1b8a3ba61e40b456d6828199c23a3d4653d",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3_lite/6dof/meshes/forearm_link.STL",
+      "source_sha256": "5365cd2365c42f0394b9bd068677efa5176a380168600a188bb2e30d1e488d8b"
+    },
+    "kortex_description/arms/gen3_lite/6dof/meshes/lower_wrist_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.032748933881521225,
+          0.03274918720126152,
+          0.1377549022436142
+        ],
+        "aabb_min": [
+          -0.03274909406900406,
+          -0.03274790197610855,
+          0.00025003147311508656
+        ],
+        "area": 0.03208809019525995,
+        "centroid": [
+          0.001498938743847394,
+          1.2467618973049296e-06,
+          0.06368211272199666
+        ],
+        "digest": "d2e5b1824f7bffc7448604d0b20a59e7343f6c42a0fea0ec89f11ce810df4647",
+        "triangles": 5218
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.3680386175305443,
+        9.35329540796068,
+        20.09785082799379
+      ],
+      "normals": "smoothed",
+      "sha256": "2860dc81f963303b371da90e0c1845f8d00a4193267d51c369f5d690adee28d3",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3_lite/6dof/meshes/lower_wrist_link.STL",
+      "source_sha256": "3d1e64b98c39bec3d7c4008e9a46ff78b03797e0280c2b93de68fe4ebc510dfc"
+    },
+    "kortex_description/arms/gen3_lite/6dof/meshes/shoulder_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03947168588638306,
+          0.039499156177043915,
+          0.15449920296669006
+        ],
+        "aabb_min": [
+          -0.03947168588638306,
+          -0.03949897736310959,
+          0.0002500201517250389
+        ],
+        "area": 0.04352222910357911,
+        "centroid": [
+          1.5413061563531695e-08,
+          -0.0017121967076932747,
+          0.06980044149165586
+        ],
+        "digest": "e2149324c13d360f969e5570092b2e22d6df1ff56dc04938b61e19dcd5141394",
+        "triangles": 5026
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.91120778385216,
+        11.589542719891535,
+        15.2705976715645
+      ],
+      "normals": "smoothed",
+      "sha256": "9c8b1b9bc4fe3af3e6259819e50964af64bfdd5ba2b983c27e13e9167ca6b8fa",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3_lite/6dof/meshes/shoulder_link.STL",
+      "source_sha256": "e01094c1339d3d161796f4aedbb195ac1b3ae713449b28d027276ccd6b7d2564"
+    },
+    "kortex_description/arms/gen3_lite/6dof/meshes/upper_wrist_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03275490924715996,
+          0.03274918720126152,
+          0.06124909594655037
+        ],
+        "aabb_min": [
+          -0.13745002448558807,
+          -0.03274790197610855,
+          -0.004248935729265213
+        ],
+        "area": 0.0609280215605606,
+        "centroid": [
+          -0.07768263407155226,
+          2.7668541035699935e-05,
+          0.027762236922261763
+        ],
+        "digest": "1812c3e3a80d76676ecd43b0fa8bec33335a48c71141d21f28cc4209462a5422",
+        "triangles": 22684
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.753463000578849,
+        12.631762035693548,
+        18.41446067100296
+      ],
+      "normals": "smoothed",
+      "sha256": "b3b018db62327501bf326988daec1d2b0f667a4716c76007f719ad143602d970",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/arms/gen3_lite/6dof/meshes/upper_wrist_link.STL",
+      "source_sha256": "a261314019b98d57177517b36ce4ced97e2c7791b99bd062e5ecf9768b6a5060"
+    },
+    "kortex_description/grippers/gen3_lite_2f/meshes/gripper_base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03299111872911453,
+          0.04473606124520302,
+          0.07764634490013123
+        ],
+        "aabb_min": [
+          -0.03299112617969513,
+          -0.04473606124520302,
+          0.00025001002359203994
+        ],
+        "area": 0.07782549778131741,
+        "centroid": [
+          1.779010382855885e-05,
+          -4.730192746570256e-06,
+          0.039611475186915185
+        ],
+        "digest": "0dd2c55899cc9b507380fc1babc2f0bf8f091fe39efd16a532dd3a2f22eeaafb",
+        "triangles": 25558
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.155409874899977,
+        12.103346298688114,
+        18.549918427693047
+      ],
+      "normals": "smoothed",
+      "sha256": "74e2d7ddc7995228d6fb6de2932bd1f26fc5867eea87d5e78e7aaacdc9488cdb",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/grippers/gen3_lite_2f/meshes/gripper_base_link.STL",
+      "source_sha256": "a2c558cfb3956d4325d4fedf425544b5c3fcf0fce58125207946fa0e3eecddc5"
+    },
+    "kortex_description/grippers/gen3_lite_2f/meshes/left_finger_dist_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          6.792286148993298e-05,
+          0.009972276166081429,
+          0.011796446517109871
+        ],
+        "aabb_min": [
+          -0.04351062700152397,
+          -0.010077698156237602,
+          -0.011796446517109871
+        ],
+        "area": 0.00336255926440698,
+        "centroid": [
+          -0.01952113279899836,
+          -0.0017854589300848826,
+          4.800329870324946e-07
+        ],
+        "digest": "3cb3444ec2bf4f8ace8620d403da46c1c7a5ccc4b46c841183bf4742a204cee3",
+        "triangles": 13088
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.333476605404849,
+        10.811205204600437,
+        16.88152978587098
+      ],
+      "normals": "smoothed",
+      "sha256": "30f21e30d149e173d843decee21ff56572b627c6d42423743ce7c469711900f8",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/grippers/gen3_lite_2f/meshes/left_finger_dist_link.STL",
+      "source_sha256": "681dee5c31fd526c4aa0918dd60947beae5d3fb1568511dfde62a4fca728e7ee"
+    },
+    "kortex_description/grippers/gen3_lite_2f/meshes/left_finger_prox_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.005999610293656588,
+          0.01574874483048916,
+          0.012119898572564125
+        ],
+        "aabb_min": [
+          -0.04675733298063278,
+          -0.0237195435911417,
+          -0.011980099603533745
+        ],
+        "area": 0.006734905372407421,
+        "centroid": [
+          -0.019831887841584035,
+          -0.004907823953779677,
+          6.974562009336137e-05
+        ],
+        "digest": "42573f00e6831139656acbfdb0ef2dd5a6fc9946fc5addf80d3461944cc945aa",
+        "triangles": 17310
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.5260775652030677,
+        10.653094738118414,
+        14.343755390909132
+      ],
+      "normals": "smoothed",
+      "sha256": "ad11f8348dbb7ae8527db4591267efcbaec52f7b0442421abe279b6b9e219707",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/grippers/gen3_lite_2f/meshes/left_finger_prox_link.STL",
+      "source_sha256": "82df8dbc59de39f54ab30099d95eb767493a8c2e3f3b37698181379013515148"
+    },
+    "kortex_description/grippers/gen3_lite_2f/meshes/right_finger_dist_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          6.792286148993298e-05,
+          0.010077698156237602,
+          0.011796446517109871
+        ],
+        "aabb_min": [
+          -0.04351062700152397,
+          -0.009972276166081429,
+          -0.011796446517109871
+        ],
+        "area": 0.0033625763631699385,
+        "centroid": [
+          -0.019521148854612858,
+          0.0017854691123024922,
+          -4.927342464405158e-07
+        ],
+        "digest": "edf02bd0cc93dcc6ac88dbe9bbbc068f1c5e83c3e97c89a7baee80071cb0494f",
+        "triangles": 13088
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.3463140700565432,
+        10.80600370975668,
+        16.91346172388846
+      ],
+      "normals": "smoothed",
+      "sha256": "547345769f3c5705766c61b52ae66e3d33e2d5c0a9591b82950a55b12c32428f",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/grippers/gen3_lite_2f/meshes/right_finger_dist_link.STL",
+      "source_sha256": "2f7ce7e9013451924e506056ae81a4b8413441c8afa503e3a3cdfa843e3e7f2a"
+    },
+    "kortex_description/grippers/gen3_lite_2f/meshes/right_finger_prox_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0059996098279953,
+          0.023719562217593193,
+          0.012119898572564125
+        ],
+        "aabb_min": [
+          -0.04675733670592308,
+          -0.015748726204037666,
+          -0.011980099603533745
+        ],
+        "area": 0.006734843968954413,
+        "centroid": [
+          -0.019831766668920135,
+          0.00490767976739742,
+          7.002931709647588e-05
+        ],
+        "digest": "67954965749094ca8b2590bf01a98d5c256aecad8b09710aa462671a6a641ae1",
+        "triangles": 17330
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.522975793640698,
+        10.652153169983267,
+        14.390351583292205
+      ],
+      "normals": "smoothed",
+      "sha256": "1b1bd6ced8ff2d38fd675b4848ec676c4206a677370bed1b1ca8e54391b37951",
+      "smooth_angle": 30.0,
+      "source": "kortex_description/grippers/gen3_lite_2f/meshes/right_finger_prox_link.STL",
+      "source_sha256": "2b19bfcea81c1985da2c69977bce9966968bb34d45f47b6639b0b7ffdbe55eec"
+    }
+  },
+  "schema": 2
+}
